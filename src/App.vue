@@ -18,7 +18,7 @@
 
 <script>
 import { reactive, toRefs, provide, defineAsyncComponent } from 'vue'
-let Child = defineAsyncComponent(() => import('./components/Child.vue'))//引入子组件
+let Child = defineAsyncComponent(() => import('./components/child.vue'))//引入子组件
 export default {
 	name: 'App',
 	components: { Child },
